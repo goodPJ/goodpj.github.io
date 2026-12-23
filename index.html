@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xun Jia · Computer Science at Clemson University</title>
+  <meta name="description" content="Xun Jia studies GPU memory management and parallel algorithms at Clemson University. Publications and open-source CUDA microbenchmarks.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 16 16">
+      <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#top"><img src="mark.svg" width="33" height="36" alt="">Xun Jia</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#software">Software</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Clemson University</p>
+        <h1 id="name">Xun Jia</h1>
+        <p class="role">Ph.D. student in Computer Science</p>
+        <div class="bio">
+          <p>I study dynamic storage allocation (DSA) on GPUs and how it affects parallel applications.</p>
+          <p>I started out parallelizing graph algorithms. At Hexagon, I saw memory become a major bottleneck. That experience shifted my focus from application code to the design of GPU memory allocators.</p>
+          <p>After studying CUDA allocators in isolation, I now measure their impact on real workloads.</p>
+        </div>
+        <div class="contact">
+          <a href="mailto:xunj@g.clemson.edu">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>
+            </svg>xunj@g.clemson.edu</a>
+          <a href="https://github.com/goodPJ">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <ol class="research-path" aria-label="Research progression from HPC applications to GPU systems">
+        <li>
+          <svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="m8 14 6-6m4 0 6 6m0 4-6 6m-4 0-6-6m1-2h14"/>
+            <circle cx="16" cy="6" r="3"/><circle cx="6" cy="16" r="3"/>
+            <circle cx="26" cy="16" r="3"/><circle cx="16" cy="26" r="3"/>
+          </svg>
+          <div>
+            <a href="#graph-paper">Parallel graph algorithms <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <p>Building visibility graphs from time series and detecting communities in parallel</p>
+          </div>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="14" cy="14" r="10"/><path d="m21 21 7 7M7 15h4l2-5 3 9 2-4h3"/>
+          </svg>
+          <div>
+            <strong>Performance analysis at Hexagon</strong>
+            <p>Identifying memory as a major bottleneck</p>
+          </div>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="4" y="6" width="24" height="8" rx="2"/>
+            <path d="M12 6v8m5-8v8M4 26v-6a2 2 0 0 1 2-2h8v8zm16-8h6a2 2 0 0 1 2 2v6h-8z"/>
+          </svg>
+          <div>
+            <a href="#allocator-paper">Characterizing CUDA allocators <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <p>Using <a href="#software">microbenchmarks</a> to measure latency, fragmentation, and throughput under concurrency</p>
+          </div>
+        </li>
+        <li class="current">
+          <svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M10 11a6 6 0 1 1 9 5.2c-2.3 1.3-3 2.2-3 4.8M16 26v.2"/>
+          </svg>
+          <div>
+            <strong>Current research</strong>
+            <p>Investigating the performance and memory trade-offs of GPU memory allocators under concurrent, allocation-intensive workloads.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="publications" aria-labelledby="papers">
+      <h2 id="papers">Selected publications</h2>
+      <article id="allocator-paper">
+        <div class="meta"><span>2026</span>IEEE IPDPSW</div>
+        <div>
+          <h3><a href="https://doi.org/10.1109/IPDPSW71298.2026.00026">Quantitative Characterization of Host-Initiated CUDA Memory Allocators: Performance, Fragmentation, and Concurrency Trade-offs</a></h3>
+          <p class="authors"><strong>Xun Jia</strong> and Shuangshuang Jin</p>
+          <div class="links">
+            <a href="https://doi.org/10.1109/IPDPSW71298.2026.00026">Paper <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/goodPJ/cuda-allocator-benchmarks">Code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@inproceedings{jia2026cuda,
+  author = {Jia, Xun and Jin, Shuangshuang},
+  title = {Quantitative Characterization of Host-Initiated {CUDA} Memory Allocators: Performance, Fragmentation, and Concurrency Trade-offs},
+  booktitle = {2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},
+  year = {2026},
+  pages = {157--166},
+  doi = {10.1109/IPDPSW71298.2026.00026}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article id="graph-paper">
+        <div class="meta"><span>2024</span>OkIP AHPC</div>
+        <div>
+          <h3><a href="https://doi.org/10.55432/978-1-6692-0007-9_8">Hybrid Parallelization for Accelerating Visibility-Graph Construction and Community Detection on Temporal Data</a></h3>
+          <p class="authors"><strong>Xun Jia</strong>, Minzhang Zheng, Liwei Wang, and Shuangshuang Jin</p>
+          <div class="links">
+            <a href="https://doi.org/10.55432/978-1-6692-0007-9_8">Paper <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://www.okipublishing.com/book/index.php/okip/catalog/download/47/59/325?inline=1">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@incollection{jia2024hybrid,
+  author = {Jia, Xun and Zheng, Minzhang and Wang, Liwei and Jin, Shuangshuang},
+  title = {Hybrid Parallelization for Accelerating Visibility-Graph Construction and Community Detection on Temporal Data},
+  booktitle = {Competitive Tools, Techniques, and Methods},
+  publisher = {OkIP},
+  year = {2024},
+  doi = {10.55432/978-1-6692-0007-9_8}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="software" aria-labelledby="tools">
+      <h2 id="tools">Software</h2>
+      <article>
+        <div class="meta"><span>CUDA</span>C++ · MIT</div>
+        <div>
+          <h3><a href="https://github.com/goodPJ/cuda-allocator-benchmarks">CUDA Allocator Benchmarks <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>Fifteen microbenchmarks for measuring allocation latency, memory fragmentation, and throughput across CUDA streams and host threads.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer><span>© Xun Jia</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
